@@ -191,7 +191,6 @@ const newestMovie = function(movies) {
 const countMovies = function() {
   return movies.length;
 };
-console.log(countMovies());
 
 
 /* ESERCIZIO 14
